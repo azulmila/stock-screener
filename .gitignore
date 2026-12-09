@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+venv/
+__pycache__/
+*.pyc
+*.log
+*.csv
+*.bak
+*.bak*
+market_cache.json
+alert_state.json
